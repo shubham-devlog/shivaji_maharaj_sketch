@@ -222,7 +222,7 @@ class SwarajyaOutroCard:
         )
 
         # Creator handle
-        _center_text(draw, W * 0.5, cy2 - 72, "@shubham_bramhane16", f_handle, (175, 186, 208, 235))
+        _center_text(draw, W * 0.5, cy2 - 72, "@shubham.devlog", f_handle, (175, 186, 208, 235))
 
         settled = Image.alpha_composite(comp, overlay)
         self.card_surf = _pil_to_rgb_surface(settled)
@@ -358,7 +358,7 @@ def generate_cover(
     )
 
     # Handle inside 1:1 & 4:5 bottom band
-    _center_text(draw, W * 0.5, 1878, "@shubham_bramhane16", f_handle, (175, 184, 206, 238))
+    _center_text(draw, W * 0.5, 1878, "@shubham.devlog", f_handle, (175, 184, 206, 238))
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     final_rgb = canvas.convert("RGB")
